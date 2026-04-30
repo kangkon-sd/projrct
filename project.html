@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Irrigation Pro</title>
+
+<link rel="stylesheet" href="project.css">
+
+</head>
+
+<body>
+
+<header>
+<h1> Smart Irrigation Pro</h1>
+</header>
+
+<div class="container">
+
+<h3> Irrigation Calculator</h3>
+
+<input type="number" id="area" placeholder="Area (hectare)">
+<select id="crop">
+<option value="1.2">Rice</option>
+<option value="1.0">Wheat</option>
+<option value="0.9">Maize</option>
+</select>
+<input type="number" id="et" placeholder="ET (mm/day)">
+
+<button onclick="calculate()">Calculate</button>
+
+<div class="result" id="output"></div>
+
+<canvas id="chart"></canvas>
+
+<h3> Live Weather</h3>
+
+<input type="text" id="city" placeholder="Enter city">
+<button onclick="getWeather()">Get Weather</button>
+
+<div class="weather" id="weather"></div>
+
+<h3> Crop Database</h3>
+
+<select id="cropSelect">
+<option value="rice">Rice</option>
+<option value="wheat">Wheat</option>
+<option value="maize">Maize</option>
+</select>
+
+<button onclick="showCrop()">Show Details</button>
+
+<div class="result" id="cropInfo"></div>
+
+<h3> Farmer Feedback</h3>
+
+<input type="text" id="name" placeholder="Your Name">
+<textarea id="comment" placeholder="Write feedback..." rows="3"></textarea>
+
+<button onclick="addComment()">Submit</button>
+
+<div class="result" id="commentList"></div>
+
+</div>
+
+<script src="project.js"></script>
+
+</body>
+</html>
